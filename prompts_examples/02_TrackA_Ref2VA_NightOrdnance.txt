@@ -1,0 +1,22 @@
+subject_definitions:
+<Subject 1> is the AGS-30 heavy ordnance squad leader shown in <Picture 1> (tactical anime operator in dark combat gear and helmet with grim focused expression) accompanied by two crouched tactical squadmates operating a heavy weapon position.
+<Subject 2> is the tripod-mounted dark matte-gunmetal AGS-30 automatic grenade launcher shown in <Picture 2>, fed by an ammunition drum and firing rapid bursts into the night sky.
+<Subject 3> is the pitch-black urban firestorm lighting, roaring molten-orange flame walls, and swirling dark smoke palette referenced from <Picture 3>.
+
+summary:
+[reference generation] A ferocious 2.33-second 2.39:1 night heavy-ordnance combat shot (B05 mid-section bridging dark tank blast into dark night missile rain) in Girls' Frontline 2: Exilium-inspired real-time 3D anime-PBR hybrid rendering. Kneeling behind shattered concrete rubble amid the intense firestorm backlight of <Subject 3>, <Subject 1> directs her squad firing <Subject 2> rapidly into the pitch-black smoke-filled sky as glowing orange-gold arcing grenade tracers streak overhead.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, hair, tactical helmet, dark military gear, and uniform markings match <Picture 1>.
+<Subject 2> (appears in [Shot 1]): fully_preserved - matte-gunmetal receiver, tripod mount, and drum magazine match <Picture 2>.
+<Subject 3> (night firestorm lighting): attribute_transfer - transfers <Picture 3>'s pitch-black sky, over 75% crushed night shadow mass, roaring molten-orange and crimson flame walls, and drifting sparks.
+
+detailed_description:
+Girls' Frontline 2: Exilium-inspired high-fidelity real-time 3D anime game rendering, cohesive hybrid of art-directed NPR character shading with clean sculpted SDF facial shadows and stylized physically based PBR battle-worn alloy and fabric, hairline color-matched structural contours only, unified cinematic volumetric lighting dyeing all skin, cloth, and metal surfaces.
+[Shot 1] (0.0-2.33s) Tight low-angle 28mm handheld 15-degree arc sweep tracking smoothly from the side-front of <Subject 1> across the recoiling barrel of <Subject 2> and tilting gently upward with subtle combat micro-shake. In the pitch-black night of a shattered concrete city battlefield engulfed in roaring walls of firestorm behind them, <Subject 1> kneels low behind cracked rubble beside two crouched squadmates manning the tripod-mounted <Subject 2>. From 0.0s to 1.0s, <Subject 1> signals sharply forward with intense focus as <Subject 2> kicks back violently in rapid automatic succession, ejecting spent brass casings cleanly from the dark gunmetal receiver while blazing warm muzzle-flash strobes carve crisp SDF anime lighting across her face, helmet rim, and tactical straps. From 1.0s to 2.33s, a rapid salvo of glowing orange-gold arcing grenade tracers streaks upward from the muzzle into the pitch-dark smoke-choked night sky, framed against towering curtains of crimson-orange flames and showering sparks with deep crushed night shadows dominating over 75% of the frame.
+
+overall_soundscape:
+Rapid thumping automatic grenade launcher recoil bursts, clinking metallic shell casings on concrete rubble, roaring urban firestorm winds, and whistling incandescent tracers ascending into the night sky.
+
+non_diegetic_music:
+N/A

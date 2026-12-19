@@ -1,0 +1,20 @@
+subject_definitions:
+<Video 1> is the source video for the target video edit, showing a slow, steady central push-in across a dark metallic sci-fi starship command bridge toward a glowing cyan holographic tactical map table flanked by dimly lit consoles and dark armored bulkheads.
+<Subject 1> is the petite female Griffin Commander Helena shown in <Picture 1> (pastel-pink long hair with twin lower braids tied with blue ribbons, crimson military beret with black band and gold-green badge, white shirt and black tie beneath a double-breasted crimson Commander trench coat with black lapels, black waist belt with utility pouch, black arm band, dark charcoal knee-high socks and dark boots), directly replacing the foreground bridge figure standing before the central holographic table in <Video 1>.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Preserving <Video 1>'s exact dark sci-fi command bridge spatial geometry, slow steady central camera push-in toward the glowing cyan holographic tactical table, illuminated console panels, and dark steel interior atmosphere, the foreground bridge officer is directly replaced by <Subject 1> rendered in Girls' Frontline 2: Exilium-inspired real-time 3D anime-PBR hybrid style with subtle red-alert perimeter rim lighting.
+
+retention_analysis:
+<Video 1> (command bridge architecture, central glowing cyan holotable, slow steady camera push-in, side console glow, and dark metallic interior): fully_preserved - the exact camera push-in trajectory, dark steel bridge ribs, glowing cyan holographic table projection, and grounded sci-fi lighting layout remain identical to <Video 1>.
+<Subject 1> (appears in [Shot 1]): fully_preserved - directly replaces the foreground bridge officer in <Video 1>, faithfully preserving <Picture 1>'s crimson beret with black band and badge, pastel-pink long hair with twin lower braids and blue ribbons, double-breasted crimson Commander trench coat with black lapels and belt, and composed resolute anime face.
+
+detailed_description:
+Girls' Frontline 2: Exilium-inspired high-fidelity real-time 3D anime game rendering, cohesive hybrid of art-directed NPR character shading with clean sculpted SDF facial shadows and stylized physically based PBR battle-worn alloy and fabric, hairline color-matched structural contours only, unified cinematic volumetric lighting dyeing all skin, cloth, and metal surfaces.
+[Shot 1] (0.0-2.0s) Directly editing <Video 1>, the camera executes the exact same slow, steady, commanding central push-in along the dark brushed-steel armored Elmo command bridge deck toward the glowing cyan holographic tactical display table. Standing firmly in the foreground before the holographic map in exact replacement of the officer in <Video 1>, <Subject 1> is seen clearly in three-quarter view wearing her signature crimson beret with black trim and gold-green badge, pastel-pink long hair with twin braided lower tails tied with blue ribbons, and double-breasted crimson Commander trench coat with black lapels, black arm band, and waist pouch. She leans slightly forward with composed, resolute violet eyes studying the pulsing cyan tactical projection; cool luminous cyan upward fill light from the holographic map cleanly illuminates her sculpted 3D anime face, beret brim, and crimson coat lapels, contrasted against deep dark-steel bridge interior shadows, crisp glowing holographic side consoles, and subtle crimson red-alert warning pulses along the armored steel bulkheads behind her.
+
+overall_soundscape:
+Low resonant armored mobile-base engine hum, quiet rhythmic holographic sonar pulse, subtle muffled red-alert klaxon chime in the distance, and soft tactical console telemetry clicks.
+
+non_diegetic_music:
+N/A

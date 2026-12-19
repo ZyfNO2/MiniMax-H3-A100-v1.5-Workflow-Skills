@@ -1,0 +1,452 @@
+{
+  "comfyui": {
+    "repo_url": "https://github.com/Comfy-Org/ComfyUI.git",
+    "version": "v0.48.2",
+    "commit": "d17e3b67206f516a278a7b4b22bd312cdb0ec2ca"
+  },
+  "extra_pip_packages_linux": [
+    "triton",
+    "sageattention",
+    "blend_modes",
+    "scenedetect>=0.6.4,<0.8",
+    "librosa",
+    "demucs",
+    "onnxruntime-gpu",
+    "huggingface_hub[hf_transfer]>=0.25.2",
+    "gguf>=0.13.0",
+    "nvidia-ml-py",
+    "av"
+  ],
+  "custom_nodes": [
+    {
+      "name": "ComfyUI-Anima-LLLite",
+      "source_type": "git",
+      "repo_url": "https://github.com/kohya-ss/ComfyUI-Anima-LLLite.git",
+      "commit": "b7495bd8eb876e334509976896702484ed19cdbb",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-Custom-Scripts",
+      "source_type": "git",
+      "repo_url": "https://github.com/pythongosssss/ComfyUI-Custom-Scripts.git",
+      "commit": "609f3afaa74b2f88ef9ce8d939626065e3247469",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-DepthAnythingV2",
+      "source_type": "git",
+      "repo_url": "https://github.com/kijai/ComfyUI-DepthAnythingV2.git",
+      "commit": "553187872eeb1d52e50dc53209fa57e569609a72",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-Easy-Use",
+      "source_type": "git",
+      "repo_url": "https://github.com/yolain/ComfyUI-Easy-Use.git",
+      "commit": "b0b47ca1372117fce575d9e744655344ebff6bef",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-FearnworksNodes-v2",
+      "source_type": "git",
+      "repo_url": "https://github.com/coolrna/ComfyUI-FearnworksNodes-v2.git",
+      "commit": "5ab4f5b62e309b90a45eadc867dccd2550bc46db",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": false,
+      "note": "Requires external fearnworks_nodes package not in requirements.txt; disabled locally too."
+    },
+    {
+      "name": "ComfyUI-FeiHou-Toolbox",
+      "source_type": "git",
+      "repo_url": "https://github.com/FX-FeiHou/ComfyUI-FeiHou-Toolbox.git",
+      "commit": "8ba47000b9aeaf6cae6a5ddfab981e668726fd8c",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-GGUF",
+      "source_type": "git",
+      "repo_url": "https://github.com/city96/ComfyUI-GGUF",
+      "commit": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-H3-ClipStream",
+      "source_type": "git",
+      "repo_url": "https://github.com/AraneaQwQ/ComfyUI-H3-ClipStream.git",
+      "commit": "6eb33444fd24f635b923abfd30ea918811584c79",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": false,
+      "note": "Superseded by ComfyUI-ximiao-H3-Toolbox (v1.5); disabled to prevent duplicate node conflicts."
+    },
+    {
+      "name": "ComfyUI-H3-HeadGroupQKV",
+      "source_type": "git",
+      "repo_url": "https://github.com/Bartimaeous777/ComfyUI-H3-HeadGroupQKV.git",
+      "commit": "7681affb67704ba6eece7e5a4908ce1bd5aeeccd",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": "Required by Az_H3 v1.5 dual-pass workflow (MiniMaxH3HeadGroupQKV low-VRAM QKV/MLP/FinalLayer optimization)."
+    },
+    {
+      "name": "ComfyUI-H3-Context-Noise",
+      "source_type": "git",
+      "repo_url": "https://github.com/Beijinren/ComfyUI-H3-Context-Noise.git",
+      "commit": "7e5531233b42dadd19c40d86770521a36508c358",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-Impact-Pack",
+      "source_type": "git",
+      "repo_url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack",
+      "commit": "6a517ebe06fea2b74fc41b3bd089c0d7173eeced",
+      "has_requirements": true,
+      "has_install_py": true,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-KJNodes",
+      "source_type": "git",
+      "repo_url": "https://github.com/kijai/ComfyUI-KJNodes.git",
+      "commit": "f4bae1f9960e5d643573a2ecf7abd56453a21821",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-LTXVideo",
+      "source_type": "git",
+      "repo_url": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+      "commit": "cd5d371518afb07d6b3641be8012f644f25269fc",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": false,
+      "note": "Local ComfyUI v0.45.6 removed interleaved_freqs_cis; fails import with v0.45.6. Keep disabled unless updating ComfyUI/LTXVideo."
+    },
+    {
+      "name": "ComfyUI-LegacyWidgetWidthFix",
+      "source_type": "git",
+      "repo_url": "https://github.com/pekkAi-dev/ComfyUI-LegacyWidgetWidthFix",
+      "commit": "0eef569a67667111ceb87a00c246740ca7902ff3",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-Manager",
+      "source_type": "git",
+      "repo_url": "https://github.com/Comfy-Org/ComfyUI-Manager",
+      "commit": "e8e0e884f29bbf02caa48e397b84c2fc2c536a62",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-PromptSync",
+      "source_type": "local_bundle",
+      "repo_url": null,
+      "commit": null,
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": "Local custom node without git remote; bundled via Drive assets/ComfyUI-PromptSync."
+    },
+    {
+      "name": "ComfyUI-RMBG",
+      "source_type": "git",
+      "repo_url": "https://github.com/1038lab/ComfyUI-RMBG",
+      "commit": "a1ca256ce5ef3d2d990935415bad76c4269aa80d",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-ReservedVRAM",
+      "source_type": "git",
+      "repo_url": "https://github.com/Windecay/ComfyUI-ReservedVRAM.git",
+      "commit": "cd9f1911d960e3d31b3908867c638a19e5d42af3",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-SolAttn_triton",
+      "source_type": "git",
+      "repo_url": "https://github.com/kijai/ComfyUI-SolAttn_triton.git",
+      "commit": "26d816ebd4f1e43a2c6e4d4759be3137f10a7a73",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": "Failed on Windows due to missing triton; works on Linux Colab with triton."
+    },
+    {
+      "name": "ComfyUI-VideoHelperSuite",
+      "source_type": "git",
+      "repo_url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+      "commit": "993082e4f2473bf4acaf06f51e33877a7eb38960",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-WanVideoWrapper",
+      "source_type": "git",
+      "repo_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+      "commit": "9f9a8e71c2341006e3404feb7c66ea8fd45e4034",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-Workflow-Encrypt",
+      "source_type": "git",
+      "repo_url": "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt.git",
+      "commit": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI-ximiao-H3-Toolbox",
+      "source_type": "git",
+      "repo_url": "https://github.com/AraneaQwQ/ComfyUI-ximiao-H3-Toolbox.git",
+      "commit": "7fbe512270bebdc0e727a114dcc777a582d98979",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": "Required by Az_H3 v1.5 dual-pass continuation workflow (AmiaomiaoH3_* nodes, Motion Context V2, TwoPassSigmas, SecondPassPrepare, ReleaseTextEncoder)."
+    },
+    {
+      "name": "ComfyUI-YCNodes-MiniMax-H3",
+      "source_type": "git",
+      "repo_url": "https://github.com/yichengup/ComfyUI-YCNodes-MiniMax-H3.git",
+      "commit": "efbe83f69ffa97a251a575ce42edc7bf8005da0c",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI_Comfyroll_CustomNodes",
+      "source_type": "git",
+      "repo_url": "https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes.git",
+      "commit": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI_Custom_Nodes_AlekPet",
+      "source_type": "git",
+      "repo_url": "https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet",
+      "commit": "d3ba728a162d1919ab93b763f05bd625df9f5950",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI_IPAdapter_plus",
+      "source_type": "git",
+      "repo_url": "https://github.com/cubiq/ComfyUI_IPAdapter_plus",
+      "commit": "a0f451a5113cf9becb0847b92884cb10cbdec0ef",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI_LayerStyle",
+      "source_type": "git",
+      "repo_url": "https://github.com/chflame163/ComfyUI_LayerStyle.git",
+      "commit": "51977b27869af9369e3d11a75d6fe8eb706f9821",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": "Needs blend_modes (installed by Colab setup script)."
+    },
+    {
+      "name": "ComfyUI_Text_Translation",
+      "source_type": "git",
+      "repo_url": "https://github.com/TFL-TFL/ComfyUI_Text_Translation.git",
+      "commit": "495f9773dd3651a366ebac664fc4b0f301e9b1b3",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "ComfyUI_UltimateSDUpscale",
+      "source_type": "git",
+      "repo_url": "https://github.com/ssitu/ComfyUI_UltimateSDUpscale",
+      "commit": "177019948d900fcd97e5b4167ceae259dd9dd312",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "Comfyui-Anima-Wardrobe",
+      "source_type": "git",
+      "repo_url": "https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe.git",
+      "commit": "e049b034641575addef313a2f1d59cea674a4d8e",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "Comfyui-Anima-Wardrobe-V5",
+      "source_type": "git",
+      "repo_url": "https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V5.git",
+      "commit": "6c18fd26cbdeaa32aac45a8e09675f06f8894f8a",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": "Has local modified user presets (user_characters.json, user_favorites.json, user_presets.json, user_scene_favorites.json)."
+    },
+    {
+      "name": "Comfyui-PainterFluxImageEdit",
+      "source_type": "git",
+      "repo_url": "https://github.com/princepainter/Comfyui-PainterFluxImageEdit.git",
+      "commit": "c901367b97d3c062cb3e4e012814a5de11f6a417",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "Comfyui_Minimax_h3_latent_Upscaler",
+      "source_type": "git",
+      "repo_url": "https://github.com/LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler.git",
+      "commit": "40316cf008b2fd8663263270669eb4da23f89d2c",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "Goohaitools-comfyui",
+      "source_type": "git",
+      "repo_url": "https://github.com/goohai/Goohaitools-comfyui.git",
+      "commit": "8d9499f74f13764182634b02a2b390579491bd21",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "H3-Long-Video-Manager",
+      "source_type": "git",
+      "repo_url": "https://github.com/AraneaQwQ/H3-Long-Video-Manager.git",
+      "commit": "89dc58523e20b4b34c69d2a96fbabe4c9ef153a6",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": false,
+      "note": "Superseded by ComfyUI-ximiao-H3-Toolbox (v1.5); disabled to prevent duplicate node conflicts."
+    },
+    {
+      "name": "Xiyun-image2video",
+      "source_type": "git",
+      "repo_url": "https://github.com/xiyunyun/Xiyun-image2video.git",
+      "commit": "2164f6ae464be2ecb38d488a99140ebc9386b994",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "comfyui-SelfLift",
+      "source_type": "git",
+      "repo_url": "https://github.com/facok/comfyui-SelfLift.git",
+      "commit": "835c3cf7919410f71f414688f049c6ca497789d0",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "comfyui-mcp-panel",
+      "source_type": "git",
+      "repo_url": "https://github.com/artokun/comfyui-mcp-panel",
+      "commit": "54603d56187c5b2871cf9c397718e43440f3316c",
+      "has_requirements": false,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "comfyui-minimax-h3-audio-T8",
+      "source_type": "git",
+      "repo_url": "https://github.com/T8mars/comfyui-minimax-h3-audio-T8.git",
+      "commit": "ee569dab831cf0d14bf8578215c7250874fad2f6",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "comfyui-vrgamedevgirl",
+      "source_type": "git",
+      "repo_url": "https://github.com/vrgamegirl19/comfyui-vrgamedevgirl.git",
+      "commit": "a9441360462a2f73275b1678b75115c945bcf0ae",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "comfyui_controlnet_aux",
+      "source_type": "git",
+      "repo_url": "https://github.com/Fannovel16/comfyui_controlnet_aux",
+      "commit": "136f125c89aed92ced1b6fbb491e13719b72fcc0",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    },
+    {
+      "name": "rgthree-comfy",
+      "source_type": "git",
+      "repo_url": "https://github.com/rgthree/rgthree-comfy",
+      "commit": "8ff50e4521881eca1fe26aec9615fc9362474931",
+      "has_requirements": true,
+      "has_install_py": false,
+      "enabled_by_default": true,
+      "note": ""
+    }
+  ]
+}

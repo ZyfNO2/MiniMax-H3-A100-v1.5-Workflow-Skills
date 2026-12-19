@@ -1,0 +1,20 @@
+subject_definitions:
+<Video 1> is the source video for the target video edit, showing an extreme low-angle right-front oblique tracking shot of a colossal dark heavy mech boosting aggressively forward-right through blistering amber-white explosion backlight and swirling dust, firing a giant right-arm weapon toward screen-left before the camera sweeps tight past its massive armored shoulders as it banks right into dense fiery smoke.
+<Subject 1> is the Voymastina AK-15 heavy exoskeleton power-mech shown in <Picture 1> (hulking dark-navy and burgundy rounded shoulder armor, open chest cockpit housing the silver-haired masked pilot, left-shoulder spherical pod, colossal right-arm multi-barrel heavy cannon, left-arm gold-tipped pile-bunker lance, glowing cyan thruster vents), directly replacing the heavy combat mech in <Video 1>.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Preserving <Video 1>'s exact extreme low-angle oblique sweeping camera, roaring amber-white explosion backlight, swirling dust-and-spark atmosphere, and aggressive boost-and-bank trajectory, the heavy mech in <Video 1> is directly replaced by <Subject 1> rendered in Girls' Frontline 2: Exilium-inspired real-time 3D anime-PBR hybrid style.
+
+retention_analysis:
+<Video 1> (extreme low-angle oblique camera sweep, booster velocity, explosion backlight, dust-and-spark atmosphere, firing timing, and silhouette exit): fully_preserved - the exact camera angle, right-front oblique looming framing, banking shoulder sweep from 1.2s to 2.0s, and smoky backlit silhouette exit remain identical to <Video 1>.
+<Subject 1> (appears in [Shot 1]): fully_preserved - directly replaces the mech in <Video 1> matching its exact scale, posture, and banking trajectory while faithfully preserving <Picture 1>'s dark-navy and burgundy rounded armor, open-cockpit silver-haired masked pilot, right-arm multi-barrel cannon, left-arm gold-tipped lance, shoulder sphere pod, and cyan thruster vents.
+
+detailed_description:
+Girls' Frontline 2: Exilium-inspired high-fidelity real-time 3D anime game rendering, cohesive hybrid of art-directed NPR character shading with clean sculpted shadows and stylized physically based PBR battle-worn alloy, hairline color-matched structural contours only, unified scene lighting and atmospheric haze dyeing all surfaces.
+[Shot 1] (0.0-2.3s) Directly editing <Video 1>, the camera locks onto the exact same extreme low-angle right-front oblique tracking sweep amid blinding amber-white explosion backlight and swirling brown-orange battle dust. From 0.0s to 1.0s, replacing the charging mech in <Video 1> 1:1, <Subject 1> looms monstrously close above the camera as it boosts aggressively across the blazing horizon, cyan vents flaring faintly beneath its dark-navy rounded shoulders while its massive right-arm multi-barrel cannon points toward lower screen-left unleashing blazing muzzle bursts and violent showers of white-orange sparks across the dust haze; the masked silver-haired pilot is dimly rim-lit inside the armored chest cockpit. From 1.0s to 1.9s, matching the exact dramatic camera sweep of <Video 1>, the lens whips close past <Subject 1>'s towering dark-navy shoulder armor, spherical left pod, and roaring back thrusters as it banks hard rightward through thick churning smoke. From 1.9s to 2.3s, matching the final frames of <Video 1>, <Subject 1> surges onward as a massive dark silhouetted giant engulfed in glowing fiery blast fog.
+
+overall_soundscape:
+Deafening jet booster roar, thunderous heavy rotary cannon fire, metallic spark spray, whistling pressure shockwave, and massive muffled explosions in dense smoke.
+
+non_diegetic_music:
+N/A

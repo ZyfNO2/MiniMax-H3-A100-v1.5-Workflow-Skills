@@ -1,0 +1,22 @@
+subject_definitions:
+<Subject 1> is Black Groza shown in <Picture 1> (pale ash-blonde long hair, cold olive-green eyes, translucent dark-brown hooded veil marked with 0 flowing in hot wind, dark charcoal-gunmetal tactical bodysuit with four red dorsal ports) armed with all four colossal crimson-burgundy biomechanical back arms shown in <Picture 2> (two towering upper crimson-cable armored arms with golden-knuckled clawed hands raised wide, and two lower crimson-cable armored arms spread outward downward like ominous mechanical wings).
+<Subject 2> is the colossal tracked armored mobile base Elmo shown in <Picture 3>, resting far across the ash-choked burning metropolis horizon partially veiled in dense black smoke and raging crimson-orange flames.
+<Subject 3> is the oppressive dark-crimson burning-city inferno lighting, jagged obsidian cliff foreground, and glowing ash-filled sky palette referenced from <Picture 4>.
+
+summary:
+[reference generation] A monumental 5.0-second 2.39:1 finale shot in Girls' Frontline 2: Exilium-inspired real-time 3D anime-PBR hybrid rendering. Standing alone atop a scorched obsidian rock cliff overlooking a vast burning ruined city bathed in the low-key crimson-orange firelight of <Subject 3>, <Subject 1> spreads all four crimson biomechanical arms wide while the camera executes an unbroken, constant-velocity aerial pullback revealing <Subject 2> smoking on the distant fiery skyline.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - translucent dark-brown hooded veil, pale ash-blonde hair, dark tactical bodysuit from <Picture 1>, and all four distinct crimson-burgundy biomechanical back arms (two massive upper arms + two lower arms with gold-knuckled claws) from <Picture 2> remain strictly faithful; a single lone commander figure on the cliff.
+<Subject 2> (appears in [Shot 1]): weak_reference - colossal tracked silhouette of <Picture 3> partially shrouded in dense black smoke and distant flames far across the burning cityscape.
+<Subject 3> (lighting & cliff atmosphere): attribute_transfer - transfers <Picture 4>'s oppressive low-key shadow mass (over 70% dark shadow), molten crimson-orange inferno glow from below, jagged obsidian cliff edge, and drifting embers without copying medieval castles or characters.
+
+detailed_description:
+Girls' Frontline 2: Exilium-inspired high-fidelity real-time 3D anime game rendering, cohesive hybrid of art-directed NPR character shading with clean sculpted SDF facial shadows and stylized physically based PBR battle-worn alloy and fabric, hairline color-matched structural contours only, unified cinematic volumetric lighting dyeing all skin, cloth, and metal surfaces.
+[Shot 1] (0.0-5.0s) Smooth, unbroken, constant-velocity 24mm aerial pullback starting from a dramatic medium-wide three-quarter heroic view of <Subject 1> standing completely alone at the edge of a jagged, scorched obsidian rock cliff and steadily gliding backward and slightly upward across all 5.0 seconds with zero cuts, zero camera shake, and zero speed jumps. From 0.0s to 1.8s, <Subject 1> stands poised against the roaring hot updraft, her translucent dark-brown hooded veil and pale ash-blonde strands whipping cleanly while all four massive crimson biomechanical back arms from <Picture 2>—two towering upper glossy dark-red armored arms with crimson muscle-cable bundles and gold-knuckled claws raised wide, plus two lower crimson biomechanical arms spread downward—unfold powerfully around her silhouette. From 1.8s to 5.0s, as the camera pulls continuously far back and slightly higher over the craggy obsidian cliff edge, the immense scale of the shattered modern burning metropolis opens below, bathed in deep oppressive shadow dominating 70% of the frame and blazing dark-crimson and molten-orange firelight raking upward from the inferno below; far across the ash-choked abyss along the smoky horizon, the colossal tracked silhouette of <Subject 2> looms dimly through towering plumes of black volumetric smoke and glowing drifting embers, leaving the jagged ridge occupied solely by <Subject 1>.
+
+overall_soundscape:
+Deep resonant apocalyptic wind roaring across the high obsidian cliff, muffled distant crackling inferno flames from the ruined city below, and low sub-bass atmospheric rumble.
+
+non_diegetic_music:
+N/A

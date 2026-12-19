@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is Black Groza shown in <Picture 1> and <Picture 2>, a composed, chilling 3D tactical anime commander with pale ash-blonde long hair, calm cold olive-green eyes, a translucent dark-brown veil marked with 0 draped over her head and shoulders, charcoal halter-neck tactical bodysuit, and dark-burgundy bio-mechanical cable-arm silhouettes emerging deep behind her shoulders.
+<Audio 1> is the Japanese voice-timbre reference for <Subject 1> (S1), containing a clear studio-recorded Japanese female vocal layer.
+
+summary:
+[reference generation + audio reference] A 4.0-second 2.39:1 low-key dramatic close-up testing native Japanese voice-timbre cloning in Girls' Frontline 2: Exilium-inspired real-time 3D anime-PBR hybrid rendering. Framed in smoldering dark crimson warzone smoke, <Subject 1> looks coldly into the lens and delivers a measured, icy Japanese declaration guided by the vocal timbre of <Audio 1>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - pale ash-blonde hair, cold olive-green irises, translucent dark-brown veil, charcoal tactical collar, and dark-burgundy back-arm silhouettes match <Picture 1> and <Picture 2>.
+<Audio 1>: reference - its calm, authoritative Japanese female vocal timbre and delivery guide <Subject 1>'s spoken Japanese line without copying the original dialogue.
+
+detailed_description:
+Girls' Frontline 2: Exilium-inspired high-fidelity real-time 3D anime character rendering, with a cohesive hybrid of art-directed NPR facial and hair shading and stylized physically based PBR material rendering. Preserve clean anime facial geometry with controlled SDF-like facial shadow shapes, soft transitions, delicate nose and lip highlights, coherent fringe shadows, layered anime irises with optical depth and eyelid shadows, and sculpted hair locks with restrained directional highlight bands; hairline color-matched structural contours appear only at overlapping hair locks, upper eyelids, and hardware seams, with unified burning battlefield lighting dyeing all skin, fabric, and gunmetal surfaces.
+[Shot 1] (0.0-4.0s) Tight 85mm shallow-depth close-up pushing very slowly forward toward <Subject 1> standing dead-center amid pitch-dark drifting crimson ash smoke and rising glowing fire embers. Over 65% of the background rests in deep smoky charcoal-umber shadow while warm flickering firelight from lower-left carves soft SDF-like sculpted shading across her right cheek, pale lips, and translucent veil hem. From 00:00.000 to 00:00.500, <Subject 1> lifts her chin slightly, her cold olive-green eyes locking relentlessly onto the camera lens as fiery embers drift past her ash-blonde bangs. From 00:00.550 to 00:03.600, <Subject 1> (S1) opens her lips cleanly with natural synchronized jaw and lip articulation and speaks calmly, coldly, and with regal menace in the exact Japanese voice timbre referenced from <Audio 1>, <d>[Japanese] 燃え尽きるがいい、エルモ号。すべてを灰に変えてやる。</d> As she finishes the final syllable at 00:03.650, she closes her lips into a razor-thin cold expression while the dark-burgundy metallic contours behind her shoulders gleam dimly in the flickering firelight.
+
+overall_soundscape:
+Low rumbling distant battlefield fires, faint crackling embers, and quiet rushing hot wind behind the crisp foreground Japanese voice.
+
+non_diegetic_music: N/A

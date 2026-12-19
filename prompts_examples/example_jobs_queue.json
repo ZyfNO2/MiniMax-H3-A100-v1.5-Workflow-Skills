@@ -1,0 +1,92 @@
+{
+  "project_name": "My_H3_v15_Project",
+  "refs_dir": "/content/elmo_v15_refs",
+  "out_dir": "/content/elmo_v15_outputs",
+  "pass1_w": 896,
+  "pass1_h": 384,
+  "pass2_w": 1280,
+  "pass2_h": 544,
+  "length": 128,
+  "trim_cap": 120,
+  "first_steps": 5,
+  "second_steps": 3,
+  "extra_steps": 1,
+  "sparse_mode": "spark",
+  "ref_image_size": "match",
+  "context_length": "5",
+  "enable_audio_context": false,
+  "audio_context_length": 24,
+  "shots": [
+    {
+      "shot_id": "Demo_01_TrackA_Ref2VA",
+      "refs": [
+        "char_4view.jpg",
+        "lighting_ref.jpg"
+      ],
+      "ref_videos": [],
+      "ref_audios": [],
+      "seed": 10001,
+      "pass1_w": 896,
+      "pass1_h": 384,
+      "pass2_w": 1280,
+      "pass2_h": 544,
+      "length": 60,
+      "trim_cap": 56,
+      "asmr_lora_strength": 0.0,
+      "ref_image_size": "match",
+      "continue_from": null,
+      "context_length": "5",
+      "enable_audio_context": false,
+      "save_to_clipbin": false,
+      "prompt": "Paste any 6-section MiniMax H3 prompt from prompts_examples/ here (using <Picture 1>, <Picture 2>, etc.)"
+    },
+    {
+      "shot_id": "Demo_02_TrackB_VideoEdit_1to1_Reskin",
+      "refs": [
+        "char_4view.jpg"
+      ],
+      "ref_videos": [
+        "source_camera_clip_24fps.mp4"
+      ],
+      "ref_audios": [],
+      "seed": 10002,
+      "pass1_w": 896,
+      "pass1_h": 384,
+      "pass2_w": 1280,
+      "pass2_h": 544,
+      "length": 52,
+      "trim_cap": 48,
+      "asmr_lora_strength": 0.0,
+      "ref_image_size": "match",
+      "continue_from": null,
+      "context_length": "5",
+      "enable_audio_context": false,
+      "save_to_clipbin": false,
+      "prompt": "Use [video editing + reference generation] + 'The target video is an edited version of <Video 1>.' + '<Video 1>: fully_preserved' for 1:1 skeleton/camera reskin!"
+    },
+    {
+      "shot_id": "Demo_03_Native_AudioRef_VoiceClone",
+      "refs": [
+        "char_closeup.jpg"
+      ],
+      "ref_videos": [],
+      "ref_audios": [
+        "voice_ref_7s.wav"
+      ],
+      "seed": 10003,
+      "pass1_w": 896,
+      "pass1_h": 384,
+      "pass2_w": 1280,
+      "pass2_h": 544,
+      "length": 88,
+      "trim_cap": 84,
+      "asmr_lora_strength": 0.0,
+      "ref_image_size": "match",
+      "continue_from": null,
+      "context_length": "5",
+      "enable_audio_context": false,
+      "save_to_clipbin": false,
+      "prompt": "Use [reference generation + audio reference] + <Audio 1> + <d>[Japanese] ...</d> for native voice-timbre cloning & lip-sync!"
+    }
+  ]
+}
